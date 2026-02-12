@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E2:39:CE last-link-down-time=dec/09/2025 05:43:37 last-link-up-time=dec/09/2025 05:43:41 link-downs=81 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E2:39:CF last-link-up-time=dec/01/2025 04:57:16 link-downs=0 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E2:39:D0 last-link-up-time=dec/01/2025 04:57:16 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=78:9A:18:E2:39:D4 last-link-down-time=dec/22/2025 08:34:33 last-link-up-time=dec/22/2025 08:34:44 link-downs=257 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=7A:9A:18:E2:39:D4 last-link-up-time=dec/01/2025 04:57:10 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=78:9A:18:E2:39:D4 last-link-up-time=dec/01/2025 04:57:09 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/01/2025 04:57:09 link-downs=0 
+ 7  R  name=mngmt-vpn type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:64:B0:26:CD:67 last-link-down-time=dec/07/2025 15:40:25 last-link-up-time=dec/07/2025 16:09:54 link-downs=20 
+ 8  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=dec/01/2025 04:57:09 link-downs=0 
+ 9  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:97:A6:0A:7A:06 last-link-down-time=dec/17/2025 20:02:33 last-link-up-time=dec/17/2025 20:02:35 link-downs=15 
+10  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:0E:A4:26:D4:F1 last-link-down-time=dec/02/2025 08:55:32 last-link-up-time=dec/02/2025 08:55:33 link-downs=1 
+

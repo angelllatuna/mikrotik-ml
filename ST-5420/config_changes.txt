@@ -1,0 +1,60 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="route added" by="" policy=write time=dec/19/2025 01:31:06 
+
+ U action="route removed" by="" policy=write time=dec/19/2025 01:31:06 
+
+ U action="route added" by="" policy=write time=dec/19/2025 01:31:06 
+
+ U action="route removed" by="" policy=write time=dec/19/2025 01:30:27 
+
+ U action="route removed" by="" policy=write time=dec/19/2025 01:30:26 
+
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=dec/09/2025 11:08:44 
+
+ U action="route added" by="" policy=write time=dec/09/2025 11:05:51 
+
+ U action="route removed" by="" policy=write time=dec/09/2025 11:05:51 
+
+ U action="route added" by="" policy=write time=dec/09/2025 11:05:51 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=dec/09/2025 11:05:47 
+
+ U action="route added" by="" policy=write time=nov/12/2025 15:38:41 
+
+ U action="route removed" by="" policy=write time=nov/12/2025 15:38:41 
+
+ U action="route added" by="" policy=write time=nov/12/2025 15:38:41 
+
+ U action="route removed" by="" policy=write time=nov/12/2025 15:38:41 
+
+ U action="route added" by="" policy=write time=nov/12/2025 13:02:23 
+
+ U action="route removed" by="" policy=write time=nov/12/2025 13:02:23 
+
+ U action="route added" by="" policy=write time=nov/12/2025 13:02:23 
+
+ U action="route removed" by="" policy=write time=nov/12/2025 13:02:23 
+
+ U action="route added" by="" policy=write time=nov/12/2025 09:20:55 
+
+ U action="route removed" by="" policy=write time=nov/12/2025 09:20:55 
+
+ U action="route added" by="" policy=write time=nov/12/2025 09:20:55 
+
+ U action="route removed" by="" policy=write time=nov/12/2025 09:20:55 
+
+ U action="device changed" by="admin" policy=write time=nov/11/2025 15:21:23 
+
+ U action="device changed" by="admin" policy=write time=nov/11/2025 15:21:13 
+
+ U action="device changed" by="admin" policy=write time=nov/11/2025 12:11:22 
+
+ U action="device changed" by="admin" policy=write time=nov/11/2025 12:11:12 
+
+ U action="device changed" by="admin" policy=write time=nov/11/2025 12:01:22 
+
+ U action="device changed" by="admin" policy=write time=nov/11/2025 12:01:12 
+
+ U action="device changed" by="admin" policy=write time=nov/11/2025 11:31

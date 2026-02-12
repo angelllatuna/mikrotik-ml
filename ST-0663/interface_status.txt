@@ -1,0 +1,4 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:51:6A last-link-down-time=dec/22/2025 02:02:44 last-link-up-time=dec/22/2025 02:02:46 link-downs=1 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:51:6B last-link-down-time=dec/21/2025 22:19:31 last-link-up-time=dec/22/2025 02:42:57 link-downs=46 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:51:6C last-link-down-time=dec/22/2025 06:24:56 last-link-up-time=dec/22/2025 06:24:58 link-downs=90 
+ 3  RS

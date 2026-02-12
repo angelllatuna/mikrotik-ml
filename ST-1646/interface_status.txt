@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E1:91:40 last-link-down-time=nov/27/2025 11:39:10 last-link-up-time=nov/27/2025 11:39:17 link-downs=35 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E1:91:41 last-link-down-time=nov/27/2025 11:38:56 last-link-up-time=nov/27/2025 11:39:15 link-downs=6 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E1:91:42 last-link-up-time=oct/24/2025 23:51:52 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=78:9A:18:E1:91:46 last-link-down-time=dec/21/2025 00:12:08 last-link-up-time=dec/21/2025 14:45:49 link-downs=84 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=7A:9A:18:E1:91:46 last-link-up-time=oct/24/2025 23:51:46 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=78:9A:18:E1:91:46 last-link-up-time=oct/24/2025 23:51:46 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=1A:B4:A0:E8:C7:78 last-link-up-time=oct/24/2025 23:51:46 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=62:C3:74:1B:81:03 last-link-up-time=oct/24/2025 23:51:46 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:AD:97:C4:9C:42 last-link-down-time=dec/18/2025 08:02:23 last-link-up-time=dec/18/2025 08:02:25 link-downs=60 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:A7:00:E3:D4:11 last-link-down-time=dec/17/2025 05:08:31 last-link-up-time=dec/17/2025 05:08:43 link-downs=6 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:F6:3A:9C:2F:BE last-link-down-time=dec/06/2025 21:28:15 last-link-up-time=dec/07/2025 15:00:15 link-downs=3 
+

@@ -1,0 +1,108 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="route added" by="" policy=write time=dec/17/2025 23:23:13 
+
+ U action="route removed" by="" policy=write time=dec/17/2025 23:23:13 
+
+ U action="route added" by="" policy=write time=dec/17/2025 23:23:13 
+
+ U action="route removed" by="" policy=write time=dec/17/2025 23:23:13 
+
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 09:18:33 
+
+ U action="route added" by="" policy=write time=dec/04/2025 09:18:01 
+
+ U action="route removed" by="" policy=write time=dec/04/2025 09:18:01 
+
+ U action="route added" by="" policy=write time=dec/04/2025 09:18:01 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 09:17:56 
+
+ U action="dhcp client removed" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 09:17:49 
+
+ U action="route added" by="" policy=write time=nov/24/2025 03:47:37 
+
+ U action="route removed" by="" policy=write time=nov/24/2025 03:47:37 
+
+ U action="route added" by="" policy=write time=nov/24/2025 03:47:36 
+
+ U action="route removed" by="" policy=write time=nov/24/2025 03:47:36 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 12:21:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 12:21:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 12:11:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 12:11:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 12:01:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 12:01:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:51:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:51:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:41:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:41:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:31:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:31:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:21:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:21:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:11:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:11:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:01:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 11:01:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:51:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:51:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:41:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:41:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:31:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:31:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:21:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:21:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:11:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:11:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:01:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 10:01:12 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 09:51:22 
+
+ U action="device changed" by="admin" policy=write time=oct/30/2025 09:51:12 
+
+ U action="device changed" by="admin" policy=write time=oct/23/2025 01:01:22 
+
+ U action="device changed" by="admin" policy=write time=oct/23/2025 01:01:12 
+
+ U action="route added" by="" policy=write time=oct/07/2025 13:37:27 
+
+ U action="route removed" by="" policy=write time=oct/07/2025 13:37:27 
+
+ U action="route added" by="" policy=write time=oct/07/2025 13:37:27 
+
+ U action="route removed" by="" policy=write time=oct/07/2025 13:37:27 
+

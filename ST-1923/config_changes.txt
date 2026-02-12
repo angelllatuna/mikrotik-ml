@@ -1,0 +1,49 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="route added" by="" policy=write time=dec/20/2025 02:42:25 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 02:42:25 
+
+ U action="route added" by="" policy=write time=dec/20/2025 02:42:25 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 02:42:25 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:31:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:31:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:21:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:11:23 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:11:13 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:01:23 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:01:13 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:51:23 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:51:13 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:41:23 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:41:12 
+
+ U action="route added" by="" policy=write time=dec/02/2025 20:02:03 
+
+ U action="route removed" by="" policy=write time=dec/02/2025 20:02:03 
+
+ U action="route added" by="" policy=write time=dec/02/2025 20:02:03 
+
+ U action="route removed" by="" policy=write time=dec/02/2025 20:02:03 
+
+ U action="route added" by="" policy=write time=dec/02/2025 20:01:12 
+
+ U action="route removed" by="" policy=write time=dec/02/2025 20:01:12 
+
+ U action="route added" by="" policy=write time=dec/02/2025 20:01:12 
+
+ U action="route removed" by="" policy=write time=dec/02/2025 20:01:12 
+

@@ -1,0 +1,5 @@
+ 0  R  name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:FB:C3:10 last-link-up-time=aug/17/2025 12:23:18 link-downs=0 
+ 1  R  comment=vpn name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:FB:C3:11 last-link-up-time=aug/17/2025 12:23:18 link-downs=0 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:FB:C3:12 last-link-up-time=aug/17/2025 12:23:18 link-downs=0 
+ 3  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=D4:CA:6D:FB:C3:15 last-link-up-time=aug/17/2025 12:23:12 link-downs=0 
+ 4  R

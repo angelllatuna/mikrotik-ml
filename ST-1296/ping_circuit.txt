@@ -1,0 +1,17 @@
+  SEQ HOST                                     SIZE TTL TIME  STATUS           
+    0 202.60.9.221                               56  55 51ms 
+    1 202.60.9.221                               56  55 51ms 
+    2 202.60.9.221                               56  55 51ms 
+    3 202.60.9.221                               56  55 51ms 
+    4 202.60.9.221                               56  55 51ms 
+    sent=5 received=5 packet-loss=0% min-rtt=51ms avg-rtt=51ms max-rtt=51ms 
+
+  SEQ HOST                                     SIZE TTL TIME  STATUS           
+    0 202.60.9.224                               56  52 26ms 
+    1 202.60.9.224                               56  52 74ms 
+    2 202.60.9.224                               56  52 17ms 
+    3 202.60.9.224                                            timeout          
+    4 202.60.9.224                               56  52 988ms
+    sent=5 received=4 packet-loss=20% min-rtt=17ms avg-rtt=276ms 
+   max-rtt=988ms 
+

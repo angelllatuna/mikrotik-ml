@@ -1,0 +1,9 @@
+ 0  R  comment=vpn name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=E4:8D:8C:5A:57:E9 last-link-down-time=oct/31/2025 17:24:39 last-link-up-time=oct/31/2025 17:24:44 link-downs=2 
+ 1  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=E4:8D:8C:5A:57:EA last-link-down-time=oct/31/2025 17:24:34 last-link-up-time=oct/31/2025 17:24:35 link-downs=2 
+ 2  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=E4:8D:8C:5A:57:ED last-link-down-time=oct/22/2025 01:27:33 last-link-up-time=oct/22/2025 01:27:39 link-downs=3 
+ 3  R  comment=wifi-internet name=wlan2 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=D6:CA:6D:F1:59:51 last-link-down-time=nov/20/2025 14:36:23 last-link-up-time=nov/20/2025 15:02:52 link-downs=3567 
+ 4  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=E4:8D:8C:5A:57:ED last-link-up-time=oct/09/2025 11:58:01 link-downs=0 
+ 5  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:1E:91:D6:BC:81 last-link-up-time=oct/09/2025 11:58:01 link-downs=0 
+ 6  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:A1:BC:4E:8A:66 last-link-down-time=nov/10/2025 10:05:50 last-link-up-time=nov/10/2025 10:05:54 link-downs=36 
+ 7  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:CB:75:D2:0F:CE last-link-down-time=nov/15/2025 18:27:19 last-link-up-time=nov/15/2025 18:27:25 link-downs=3 
+

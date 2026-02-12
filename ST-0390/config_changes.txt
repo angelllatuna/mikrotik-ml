@@ -1,0 +1,131 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="route added" by="" policy=write time=dec/06/2025 07:55:51 
+
+ U action="route removed" by="" policy=write time=dec/06/2025 07:55:51 
+
+ U action="route added" by="" policy=write time=dec/06/2025 07:55:51 
+
+ U action="route removed" by="" policy=write time=dec/06/2025 07:55:51 
+
+ U action="filter rule added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:23:20 
+
+ U action="filter rule added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:23:19 
+
+ U action="filter rule added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:21 
+
+ U action="filter rule added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:19 
+
+ U action="address list entry added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:12 
+
+ U action="address list entry added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:10 
+
+ U action="address list entry added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:09 
+
+ U action="address list entry added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:07 
+
+ U action="address list entry added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:06 
+
+ U action="address list entry added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 11:22:04 
+
+ U action="device removed" by="gtprodsupportfull" policy=write 
+    time=nov/28/2025 15:22:45 
+
+ U action="dhcp client changed" by="gtprodsupportfull" policy=write 
+    time=nov/28/2025 15:22:39 
+
+ U action="dhcp client changed" by="gtprodsupportfull" policy=write 
+    time=nov/28/2025 15:22:35 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=nov/28/2025 15:22:17 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=nov/28/2025 15:22:17 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=nov/28/2025 15:22:17 
+
+ U action="new script added" by="admin" policy=write 
+    time=nov/28/2025 15:22:17 
+
+ U action="new script added" by="admin" policy=write 
+    time=nov/28/2025 15:22:17 
+
+ U action="dns changed" by="admin" policy=write time=nov/28/2025 15:22:17 
+
+ U action="bandwidth-server changed" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="config changed" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="mac ping changed" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="mac winbox setting changed" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="mac-server interface changed" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="user admin removed" by="admin" policy=write,policy 
+    time=nov/28/2025 15:22:16 
+
+ U action="user gtprodsupportfull added" by="admin" policy=write,policy 
+    time=nov/28/2025 15:22:16 
+
+ U action="user gtprodsupportronly added" by="admin" policy=write,policy 
+    time=nov/28/2025 15:22:16 
+
+ U action="system identity changed" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="dhcp server dhcp1 changed" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="hotspot server hotspot1 changed" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="address changed" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="bridge port added" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="bridge port added" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="device added" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="device added" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="device changed" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="changed snmp settings" by="admin" policy=write 
+    time=nov/28/2025 15:22:16 
+
+ U action="item added" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="log rule added" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="log rule added" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="log rule added" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="log rule added" by="admin" policy=write time=nov/28/2025 15:22:16 
+
+ U action="log rule added" by="admin" policy=write time=nov/28/2025 15:22:15 
+
+ U action="log rule added" by="admin" policy=write time=nov/28/2025 15:22:15 
+
+ U action="log rule added" by="admin" policy=write time=nov/28/2025 15:22:15 
+
+ U action="log rule added" by="adm

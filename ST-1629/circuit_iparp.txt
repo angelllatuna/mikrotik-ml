@@ -1,0 +1,5 @@
+Flags: X - disabled, I - invalid, H - DHCP, D - dynamic, P - published, 
+C - complete 
+ #    ADDRESS         MAC-ADDRESS       INTERFACE                              
+ 0 D  202.60.9.221                      null                                   
+ 1 DC

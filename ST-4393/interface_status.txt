@@ -1,0 +1,12 @@
+ 0  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=18:FD:74:5C:D4:C6 last-link-up-time=dec/17/2025 18:16:42 link-downs=0 
+ 1  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=18:FD:74:5C:D4:C7 last-link-down-time=dec/18/2025 22:04:42 last-link-up-time=dec/18/2025 22:04:44 link-downs=4 
+ 2  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=18:FD:74:5C:D4:CB last-link-down-time=dec/22/2025 07:28:16 last-link-up-time=dec/22/2025 07:28:22 link-downs=6 
+ 3  RS comment=wifi-internet name=wlan2 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=1A:FD:74:5C:D4:CB last-link-down-time=dec/22/2025 08:15:26 last-link-up-time=dec/22/2025 08:19:28 link-downs=265 
+ 4  RS comment=wifi-internet name=wlan3 default-name=wlan2 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=18:FD:74:5C:D4:CA last-link-down-time=dec/22/2025 08:24:01 last-link-up-time=dec/22/2025 08:28:39 link-downs=201 
+ 5  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=1A:FD:74:5C:D4:CB last-link-up-time=dec/17/2025 18:16:36 link-downs=0 
+ 6  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=18:FD:74:5C:D4:CB last-link-up-time=dec/17/2025 18:16:36 link-downs=0 
+ 7  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/17/2025 18:16:36 link-downs=0 
+ 8  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=dec/17/2025 18:16:36 link-downs=0 
+ 9  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:47:08:77:FF:B8 last-link-up-time=dec/17/2025 18:16:51 link-downs=0 
+10  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:C4:04:CE:5C:6F last-link-up-time=dec/17/2025 18:16:56 link-downs=0 
+

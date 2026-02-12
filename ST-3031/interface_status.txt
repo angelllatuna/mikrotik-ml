@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=DC:2C:6E:84:D7:FB last-link-down-time=dec/21/2025 20:08:49 last-link-up-time=dec/21/2025 20:08:54 link-downs=4 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=DC:2C:6E:84:D7:FC last-link-up-time=dec/21/2025 00:08:34 link-downs=0 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=DC:2C:6E:84:D7:FD last-link-up-time=dec/21/2025 00:08:34 link-downs=0 
+ 3  RS name=port4 default-name=ether4 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=DC:2C:6E:84:D7:FE last-link-down-time=dec/21/2025 15:08:05 last-link-up-time=dec/21/2025 15:08:07 link-downs=1 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=DE:2C:6E:84:D8:01 last-link-up-time=dec/21/2025 00:08:27 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=DC:2C:6E:84:D8:01 last-link-up-time=dec/21/2025 00:08:27 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=6E:32:BD:FE:89:7B last-link-up-time=dec/21/2025 00:08:27 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=22:31:DB:CB:6E:D1 last-link-up-time=dec/21/2025 00:08:27 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:44:5D:24:F9:58 last-link-down-time=dec/21/2025 15:26:47 last-link-up-time=dec/21/2025 15:26:49 link-downs=10 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:03:03:E3:41:E2 last-link-down-time=dec/21/2025 15:18:43 last-link-up-time=dec/21/2025 15:24:40 link-downs=5 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:6C:BA:AD:F8:06 last-link-up-time=dec/21/2025 00:09:26 link-downs=0 
+

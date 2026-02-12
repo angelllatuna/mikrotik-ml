@@ -1,0 +1,4 @@
+ 0   name=ST-3959scadmin group=full address="" last-logged-in=oct/25/2021 13:44:15 
+ 1   name=gtprodsupportronly group=read address=202.60.10.150/32 last-logged-in=dec/02/2025 10:17:39 
+ 2   name=gtprodsupportfull group=full address=202.60.10.244/32,202.60.11.244/32,202.60.11.135/32,202.60.10.122/32 last-logged-in=nov/14/2025 05:50:19 
+

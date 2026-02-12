@@ -1,0 +1,126 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device changed" by="admin" policy=write time=dec/17/2025 10:51:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 10:51:12 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 10:41:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 10:41:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:31:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:31:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:21:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:11:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:11:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:01:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:01:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:51:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:51:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:41:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:41:12 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 15:21:23 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 15:21:13 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 15:11:22 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 15:11:12 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 15:01:22 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 15:01:12 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 14:51:22 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 14:51:12 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 14:41:22 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 14:41:12 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 14:31:22 
+
+ U action="device changed" by="admin" policy=write time=nov/30/2025 14:31:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 04:01:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 04:01:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:51:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:51:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:41:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:41:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:31:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:31:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:21:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:21:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:11:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:11:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:01:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 03:01:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:51:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:51:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:41:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:41:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:31:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:31:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:21:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:21:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:11:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:11:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:01:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 02:01:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:51:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:51:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:41:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:41:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:31:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:31:12 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:21:22 
+
+ U action="device changed" by="admin" policy=write time=nov/29/2025 01:21:12 
+
+ U action="device changed" by="admin" polic

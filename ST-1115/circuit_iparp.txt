@@ -1,0 +1,13 @@
+Flags: X - disabled, I - invalid, H - DHCP, D - dynamic, P - published, 
+C - complete 
+ #    ADDRESS         MAC-ADDRESS       INTERFACE                              
+ 0 D  192.168.8.1                       port1                                  
+ 1 DC 192.168.254.254 94:B2:71:65:98:87 port2                                  
+ 2 DC 192.168.14.1    00:19:17:11:CD:DB bridge1                                
+ 3 DC 192.168.14.10   8C:EC:4B:6C:7D:FE bridge1                                
+ 4 DC 192.168.14.2    00:19:17:11:CD:DA bridge1                                
+ 5 DC 192.168.14.20   00:19:17:04:12:DD bridge1                                
+ 6 DC 192.168.14.12   94:FB:29:1A:B3:C2 bridge1                                
+ 7 DC 192.168.15.95   9A:FE:E3:67:DE:20 BridgeWireless                         
+ 8 DC 192.168.15.239  52:BF:4E:96:11:DE BridgeWireless                         
+

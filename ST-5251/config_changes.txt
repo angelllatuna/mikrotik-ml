@@ -1,0 +1,40 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=dec/09/2025 10:43:33 
+
+ U action="route added" by="" policy=write time=dec/09/2025 10:40:00 
+
+ U action="route removed" by="" policy=write time=dec/09/2025 10:40:00 
+
+ U action="route added" by="" policy=write time=dec/09/2025 10:40:00 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=dec/09/2025 10:39:56 
+
+ U action="dhcp client removed" by="gtprodsupportfull" policy=write 
+    time=dec/09/2025 10:38:12 
+
+ U action="route added" by="" policy=write time=dec/03/2025 15:11:47 
+
+ U action="route removed" by="" policy=write time=dec/03/2025 15:11:47 
+
+ U action="route added" by="" policy=write time=dec/03/2025 15:11:47 
+
+ U action="route removed" by="" policy=write time=dec/03/2025 15:11:47 
+
+ U action="route added" by="" policy=write time=dec/03/2025 08:49:41 
+
+ U action="route removed" by="" policy=write time=dec/03/2025 08:49:41 
+
+ U action="route added" by="" policy=write time=dec/03/2025 08:49:41 
+
+ U action="route removed" by="" policy=write time=dec/03/2025 08:49:41 
+
+ U action="route added" by="" policy=write time=dec/01/2025 15:05:37 
+
+ U action="route removed" by="" policy=write time=dec/01/2025 15:05:37 
+
+ U action="route added" by="" policy=write time=dec/01/2025 15:05:36 
+
+ U action="route removed" by="" policy=write time=dec/01/2025 15:05:36 
+

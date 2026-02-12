@@ -1,0 +1,4 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:F5:8A:A6 last-link-up-time=dec/21/2025 01:24:47 link-downs=0 
+ 1  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:F5:8A:A8 last-link-up-time=dec/21/2025 01:24:47 link-downs=0 
+ 2  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=D4:CA:6D:F5:8A:AB last-link-up-time=dec/21/2025 01:24:41 link-downs=0 
+ 3  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/21/2025 01:24:41 link-downs=0 

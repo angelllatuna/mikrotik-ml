@@ -1,0 +1,12 @@
+ 0 ADS  dst-address=202.60.8.0/21 gateway=10.9.32.1 gateway-status=10.9.32.1 reachable via  psc-vpn0 distance=1 scope=30 target-scope=10 
+ 1 ADS  dst-address=202.60.9.49/32 gateway=10.9.32.1 gateway-status=10.9.32.1 reachable via  psc-vpn0 distance=1 scope=30 target-scope=10 
+ 2   S  comment=via PRIMARY dst-address=202.60.9.220/32 gateway=202.60.9.221 gateway-status=202.60.9.221 unreachable check-gateway=ping distance=1 scope=30 target-scope=10 
+ 3 A S  comment=via BACKUP dst-address=202.60.9.220/32 gateway=202.60.9.224 gateway-status=202.60.9.224 recursive via 202.164.179.209 port1 check-gateway=ping distance=10 scope=30 target-scope=10 
+ 4   S  dst-address=202.60.9.221/32 gateway=192.168.254.254 gateway-status=192.168.254.254 unreachable distance=1 scope=10 target-scope=10 
+ 5 A S  comment=via null dst-address=202.60.9.221/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+ 6 A S  dst-address=202.60.9.223/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=30 target-scope=10 
+ 7   S  dst-address=202.60.9.223/32 gateway=202.164.179.209 gateway-status=202.164.179.209 reachable via  port1 distance=2 scope=10 target-scope=10 
+ 8   S  dst-address=202.60.9.223/32 gateway=192.168.254.254 gateway-status=192.168.254.254 unreachable distance=2 scope=10 target-scope=10 
+ 9 A S  dst-address=202.60.9.224/32 gateway=202.164.179.209 gateway-status=202.164.179.209 reachable via  port1 distance=1 scope=10 target-scope=10 
+10   S  comment=via null dst-address=202.60.9.224/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+

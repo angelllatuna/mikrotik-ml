@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=48:A9:8A:29:6F:C6 last-link-up-time=nov/12/2025 14:52:00 link-downs=0 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=48:A9:8A:29:6F:C7 last-link-up-time=nov/12/2025 14:52:00 link-downs=0 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=48:A9:8A:29:6F:C8 last-link-up-time=nov/12/2025 14:52:00 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=48:A9:8A:29:6F:CC last-link-down-time=dec/21/2025 17:42:22 last-link-up-time=dec/21/2025 17:42:29 link-downs=75 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=4A:A9:8A:29:6F:CC last-link-up-time=nov/12/2025 14:51:55 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=48:A9:8A:29:6F:CC last-link-up-time=nov/12/2025 14:51:55 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=nov/12/2025 14:51:55 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=nov/12/2025 14:51:55 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:97:14:0A:BA:AB last-link-down-time=dec/12/2025 02:01:04 last-link-up-time=dec/12/2025 02:01:21 link-downs=58 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:6D:F6:22:FD:F4 last-link-down-time=dec/08/2025 19:41:01 last-link-up-time=dec/08/2025 19:41:04 link-downs=11 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:65:70:B2:28:63 last-link-down-time=dec/19/2025 11:26:51 last-link-up-time=dec/19/2025 23:21:25 link-downs=8 
+

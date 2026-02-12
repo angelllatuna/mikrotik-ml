@@ -1,0 +1,94 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:31:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:31:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:21:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:21:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:11:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:11:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:01:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 22:01:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 21:51:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 21:51:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 21:41:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=dec/06/2025 21:41:12 
+
+ U action="route added" by="" policy=write time=dec/03/2025 06:52:13 
+
+ U action="route removed" by="" policy=write time=dec/03/2025 06:52:13 
+
+ U action="route added" by="" policy=write time=dec/03/2025 06:52:13 
+
+ U action="route removed" by="" policy=write time=dec/03/2025 06:52:04 
+
+ U action="route added" by="" policy=write time=dec/02/2025 18:35:47 
+
+ U action="route removed" by="" policy=write time=dec/02/2025 18:35:47 
+
+ U action="route added" by="" policy=write time=dec/02/2025 18:35:47 
+
+ U action="route removed" by="" policy=write time=dec/02/2025 18:35:42 
+
+ U action="route added" by="" policy=write time=nov/28/2025 16:59:59 
+
+ U action="route removed" by="" policy=write time=nov/28/2025 16:59:59 
+
+ U action="route added" by="" policy=write time=nov/28/2025 16:59:58 
+
+ U action="route removed" by="" policy=write time=nov/28/2025 16:59:55 
+
+ U action="route removed" by="" policy=write time=nov/28/2025 16:59:55 
+
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=nov/28/2025 10:48:19 
+
+ U action="route added" by="" policy=write time=nov/28/2025 10:48:05 
+
+ U action="route added" by="" policy=write time=nov/28/2025 10:48:05 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=nov/28/2025 10:48:02 
+
+ U action="dhcp client removed" by="gtprodsupportfull" policy=write 
+    time=nov/28/2025 10:47:38 
+
+ U action="route added" by="gtprodsupportfull" policy=write 
+    time=sep/08/2025 22:22:06 
+
+ U action="route added" by="gtprodsupportfull" policy=write 
+    time=sep/08/2025 22:22:06 
+
+ U action="route added" by="gtprodsupportfull" policy=write 
+    time=sep/08/2025 22:22:05 
+
+ U action="user gtprodsupportfull changed" by="gtprodsupportfull" 
+    policy=write,policy time=jul/09/2025 21:09:58 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=jun/20/2025 16:41:24 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=jun/20/2025 16:41:14 
+

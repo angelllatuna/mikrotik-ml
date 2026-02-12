@@ -1,0 +1,2 @@
+ 0   interface=port1 add-default-route=yes default-route-distance=1 use-peer-dns=yes use-peer-ntp=yes dhcp-options=hostname,clientid status=bound address=192.168.8.210/24 gateway=192.168.8.1 dhcp-server=192.168.8.1 primary-dns=192.168.8.1 expires-after=8h6m42s 
+

@@ -1,0 +1,53 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:31:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:31:12 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:21:12 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:11:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:11:12 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:01:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 20:01:12 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 19:51:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 19:51:12 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 19:41:22 
+
+ U action="device changed" by="admin" policy=write time=dec/17/2025 19:41:12 
+
+ U action="route added" by="" policy=write time=dec/16/2025 06:22:10 
+
+ U action="route removed" by="" policy=write time=dec/16/2025 06:22:10 
+
+ U action="route added" by="" policy=write time=dec/16/2025 06:22:10 
+
+ U action="route removed" by="" policy=write time=dec/16/2025 06:21:15 
+
+ U action="route removed" by="" policy=write time=dec/16/2025 06:21:15 
+
+ U action="route removed" by="" policy=write time=dec/16/2025 06:21:15 
+
+ U action="route removed" by="" policy=write time=dec/16/2025 06:21:15 
+
+ U action="route added" by="" policy=write time=dec/16/2025 00:03:28 
+
+ U action="route removed" by="" policy=write time=dec/16/2025 00:03:28 
+
+ U action="route added" by="" policy=write time=dec/16/2025 00:03:28 
+
+ U action="route added" by="" policy=write time=dec/15/2025 17:14:14 
+
+ U action="route removed" by="" policy=write time=dec/15/2025 17:14:14 
+
+ U action="route added" by="" policy=write time=dec/15/2025 17:14:13 
+
+ U action="route removed" by="" policy=write time=dec/15/2025 17:14:13 
+

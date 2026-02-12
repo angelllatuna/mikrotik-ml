@@ -1,0 +1,58 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="route added" by="" policy=write time=dec/20/2025 23:59:28 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 23:59:28 
+
+ U action="route added" by="" policy=write time=dec/20/2025 23:59:28 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 23:59:28 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 23:51:23 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 23:51:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 23:41:23 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 23:41:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 23:31:23 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 23:31:12 
+
+ U action="route added" by="" policy=write time=dec/20/2025 22:22:45 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 22:22:45 
+
+ U action="route added" by="" policy=write time=dec/20/2025 22:22:45 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 22:22:45 
+
+ U action="route added" by="" policy=write time=dec/20/2025 22:07:29 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 22:07:29 
+
+ U action="route added" by="" policy=write time=dec/20/2025 22:07:29 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 22:07:28 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 22:01:23 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 22:01:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:51:23 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:51:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:41:23 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:41:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:31:23 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:31:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:21:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/20

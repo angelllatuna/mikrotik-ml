@@ -1,0 +1,258 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="route added" by="" policy=write time=dec/11/2025 01:49:31 
+
+ U action="route removed" by="" policy=write time=dec/11/2025 01:49:31 
+
+ U action="route added" by="" policy=write time=dec/11/2025 01:49:31 
+
+ U action="route removed" by="" policy=write time=dec/11/2025 01:49:31 
+
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 09:46:20 
+
+ U action="route added" by="" policy=write time=nov/29/2025 03:40:51 
+
+ U action="route removed" by="" policy=write time=nov/29/2025 03:40:51 
+
+ U action="route added" by="" policy=write time=nov/29/2025 03:40:51 
+
+ U action="route removed" by="" policy=write time=nov/29/2025 03:40:51 
+
+ U action="route added" by="" policy=write time=nov/22/2025 04:17:12 
+
+ U action="route removed" by="" policy=write time=nov/22/2025 04:17:12 
+
+ U action="route removed" by="" policy=write time=nov/22/2025 04:17:12 
+
+ U action="route added" by="" policy=write time=nov/22/2025 04:17:12 
+
+ U action="route removed" by="" policy=write time=nov/22/2025 04:17:12 
+
+ U action="route removed" by="" policy=write time=nov/22/2025 04:17:12 
+
+ U action="route added" by="" policy=write time=nov/14/2025 18:09:58 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 18:09:58 
+
+ U action="route added" by="" policy=write time=nov/14/2025 18:09:58 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 18:09:58 
+
+ U action="device removed" by="gtprodsupportfull" policy=write 
+    time=nov/14/2025 17:59:46 
+
+ U action="dhcp client changed" by="gtprodsupportfull" policy=write 
+    time=nov/14/2025 17:59:38 
+
+ U action="dhcp client changed" by="gtprodsupportfull" policy=write 
+    time=nov/14/2025 17:59:35 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="new script added" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="new script added" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="dns changed" by="admin" policy=write time=nov/14/2025 17:59:23 
+
+ U action="bandwidth-server changed" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="config changed" by="admin" policy=write time=nov/14/2025 17:59:23 
+
+ U action="mac ping changed" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="mac winbox setting changed" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="mac-server interface changed" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="user admin removed" by="admin" policy=write,policy 
+    time=nov/14/2025 17:59:23 
+
+ U action="user gtprodsupportfull added" by="admin" policy=write,policy 
+    time=nov/14/2025 17:59:23 
+
+ U action="user gtprodsupportronly added" by="admin" policy=write,policy 
+    time=nov/14/2025 17:59:23 
+
+ U action="system identity changed" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="dhcp server dhcp1 changed" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="hotspot server hotspot1 changed" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="address changed" by="admin" policy=write time=nov/14/2025 17:59:23 
+
+ U action="bridge port added" by="admin" policy=write 
+    time=nov/14/2025 17:59:23 
+
+ U action="bridge port added" by="admin" policy=write 
+    time=nov/14/2025 17:59:22 
+
+ U action="device added" by="admin" policy=write time=nov/14/2025 17:59:22 
+
+ U action="device added" by="admin" policy=write time=nov/14/2025 17:59:22 
+
+ U action="device changed" by="admin" policy=write time=nov/14/2025 17:59:22 
+
+ U action="changed snmp settings" by="admin" policy=write 
+    time=nov/14/2025 17:59:22 
+
+ U action="item added" by="admin" policy=write time=nov/14/2025 17:59:22 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:09:27 
+
+ U action="log action added" by="admin" policy=write 
+    time=jan/02/1970 08:09:27 
+
+ U action="log action changed" by="admin" policy=write 
+    time=jan/02/1970 08:09:27 
+
+ U action="SNTP client configuration changed" by="admin" policy=write 
+    time=jan/02/1970 08:09:27 
+
+ U action="system identity changed" by="admin" policy=write 
+    time=jan/02/1970 08:09:27 
+
+ U action="RouterBoard configuration changed" by="admin" policy=write 
+    time=jan/02/1970 08:09:27 
+
+ U action="system time zone settings changed" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="RADIUS client added" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="ip service changed" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="ip service changed" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="ip service changed" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="ip service changed" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="ip service changed" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="ip service changed" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:27 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot walled-garden rule added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="hotspot user admin added" by="admin" policy=write 
+    time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+
+ U action="nat rule added" by="admin" policy=write time=jan/02/1970 00:09:26 
+

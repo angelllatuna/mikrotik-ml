@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:0A:21:A7 last-link-up-time=dec/11/2025 15:46:36 link-downs=0 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:0A:21:A8 last-link-up-time=dec/11/2025 15:46:37 link-downs=0 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:0A:21:A9 last-link-down-time=dec/20/2025 00:08:51 last-link-up-time=dec/20/2025 00:08:53 link-downs=5 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=08:55:31:0A:21:AD last-link-down-time=dec/21/2025 02:09:39 last-link-up-time=dec/22/2025 01:42:19 link-downs=118 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=D6:CA:6D:F1:59:51 last-link-up-time=dec/11/2025 15:46:30 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=08:55:31:0A:21:AD last-link-up-time=dec/11/2025 15:46:29 link-downs=0 
+ 6  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=46:B7:DA:42:43:2F last-link-up-time=dec/11/2025 15:46:30 link-downs=0 
+ 7  R  name=null2 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=EA:46:9C:B9:A1:C4 last-link-up-time=dec/11/2025 15:46:30 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:6C:D7:2B:83:DB last-link-down-time=dec/12/2025 02:01:03 last-link-up-time=dec/12/2025 02:01:12 link-downs=2 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:5F:8B:B5:9A:2A last-link-up-time=dec/11/2025 15:47:03 link-downs=0 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:B0:DF:A5:88:61 last-link-down-time=dec/20/2025 20:01:44 last-link-up-time=dec/20/2025 20:01:47 link-downs=20 
+

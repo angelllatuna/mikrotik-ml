@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E1:95:92 last-link-up-time=dec/19/2025 05:08:25 link-downs=0 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E1:95:93 last-link-down-time=dec/19/2025 05:08:38 last-link-up-time=dec/19/2025 05:08:39 link-downs=1 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=78:9A:18:E1:95:94 last-link-up-time=dec/19/2025 05:08:25 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=78:9A:18:E1:95:98 last-link-down-time=dec/21/2025 11:38:53 last-link-up-time=dec/21/2025 11:38:54 link-downs=5 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=7A:9A:18:E1:95:98 last-link-up-time=dec/19/2025 05:08:19 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=78:9A:18:E1:95:98 last-link-up-time=dec/19/2025 05:08:19 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/19/2025 05:08:19 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=dec/19/2025 05:08:19 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:AB:07:46:4A:EE last-link-down-time=dec/19/2025 05:10:48 last-link-up-time=dec/19/2025 05:10:50 link-downs=1 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:43:05:2A:E0:3E last-link-up-time=dec/19/2025 05:09:07 link-downs=0 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:78:1F:12:C1:06 last-link-down-time=dec/21/2025 03:51:35 last-link-up-time=dec/21/2025 03:51:37 link-downs=3 
+

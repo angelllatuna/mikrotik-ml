@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=18:FD:74:5C:CA:68 last-link-down-time=dec/18/2025 06:33:23 last-link-up-time=dec/18/2025 06:33:24 link-downs=2 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=18:FD:74:5C:CA:69 last-link-down-time=dec/22/2025 08:38:45 last-link-up-time=dec/22/2025 08:38:47 link-downs=365 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=18:FD:74:5C:CA:6A last-link-up-time=dec/17/2025 03:08:09 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=18:FD:74:5C:CA:6E last-link-down-time=dec/20/2025 07:44:55 last-link-up-time=dec/20/2025 07:45:00 link-downs=11 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=1A:FD:74:5C:CA:6E last-link-up-time=dec/17/2025 03:08:04 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=18:FD:74:5C:CA:6E last-link-up-time=dec/17/2025 03:08:04 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=1A:B4:A0:E8:C7:78 last-link-up-time=dec/17/2025 03:08:04 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=62:C3:74:1B:81:03 last-link-up-time=dec/17/2025 03:08:04 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:E0:4C:86:4E:54 last-link-down-time=dec/22/2025 00:50:37 last-link-up-time=dec/22/2025 00:50:38 link-downs=6 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:D1:CF:60:12:C1 last-link-down-time=dec/22/2025 00:45:26 last-link-up-time=dec/22/2025 00:48:30 link-downs=2 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:B3:CC:4E:DE:B6 last-link-down-time=dec/19/2025 03:22:13 last-link-up-time=dec/19/2025 03:23:38 link-downs=1 
+

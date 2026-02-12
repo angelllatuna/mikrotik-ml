@@ -1,0 +1,4 @@
+ 0    comment=system default user name=admin group=full address="" last-logged-in=jul/05/2025 12:37:55 
+ 1    name=gtprodsupportronly group=read address=202.60.10.150/32 last-logged-in=dec/21/2025 01:59:26 
+ 2    name=gtprodsupportfull group=full address=202.60.10.244/32,202.60.11.244/32,202.60.11.135/32,202.60.10.122/32 last-logged-in=jul/05/2025 12:39:51 
+

@@ -1,0 +1,103 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device removed" by="gtprodsupportfull" policy=write 
+    time=jan/02/1970 08:11:29 
+
+ U action="dhcp client changed" by="gtprodsupportfull" policy=write 
+    time=jan/02/1970 08:11:23 
+
+ U action="dhcp client changed" by="gtprodsupportfull" policy=write 
+    time=jan/02/1970 08:11:21 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="new script scheduled" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="new script added" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="new script added" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="dns changed" by="admin" policy=write time=jan/02/1970 08:11:04 
+
+ U action="bandwidth-server changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="config changed" by="admin" policy=write time=jan/02/1970 08:11:04 
+
+ U action="mac ping changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="mac winbox setting changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="mac-server interface changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="user admin removed" by="admin" policy=write,policy 
+    time=jan/02/1970 08:11:04 
+
+ U action="user gtprodsupportfull added" by="admin" policy=write,policy 
+    time=jan/02/1970 08:11:04 
+
+ U action="user gtprodsupportronly added" by="admin" policy=write,policy 
+    time=jan/02/1970 08:11:04 
+
+ U action="system identity changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="dhcp server dhcp1 changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="hotspot server hotspot1 changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:04 
+
+ U action="address changed" by="admin" policy=write time=jan/02/1970 08:11:04 
+
+ U action="bridge port added" by="admin" policy=write 
+    time=jan/02/1970 08:11:03 
+
+ U action="bridge port added" by="admin" policy=write 
+    time=jan/02/1970 08:11:03 
+
+ U action="device added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="device added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="device changed" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="changed snmp settings" by="admin" policy=write 
+    time=jan/02/1970 08:11:03 
+
+ U action="item added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log rule added" by="admin" policy=write time=jan/02/1970 08:11:03 
+
+ U action="log action added" by="admin" policy=write 
+    time=jan/02/1970 08:11:03 
+
+ U action="log action changed" by="admin" policy=write 
+    time=jan/02/1970 08:11:03 
+
+ U action="ssh settings ch

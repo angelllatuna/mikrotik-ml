@@ -1,0 +1,3 @@
+ 0   interface=port2 add-default-route=no use-peer-dns=no use-peer-ntp=no dhcp-options=hostname,clientid status=bound address=192.168.1.136/24 gateway=192.168.1.1 dhcp-server=192.168.1.1 primary-dns=192.168.1.1 expires-after=11h13m7s 
+ 1 I interface=port1 add-default-route=no use-peer-dns=no use-peer-ntp=no dhcp-options=hostname,clientid 
+

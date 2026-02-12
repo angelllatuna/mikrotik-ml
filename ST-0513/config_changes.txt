@@ -1,0 +1,27 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device changed" by="admin" policy=write time=dec/22/2025 01:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/22/2025 01:21:12 
+
+ U action="device changed" by="admin" policy=write time=dec/21/2025 11:31:22 
+
+ U action="device changed" by="admin" policy=write time=dec/21/2025 11:31:12 
+
+ U action="device changed" by="admin" policy=write time=dec/21/2025 11:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/21/2025 11:21:12 
+
+ U action="device changed" by="admin" policy=write time=dec/21/2025 11:11:22 
+
+ U action="device changed" by="admin" policy=write time=dec/21/2025 11:11:12 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/20/2025 21:21:12 
+
+ U action="route added" by="" policy=write time=dec/20/2025 10:03:43 
+
+ U action="route removed" by="" policy=write time=dec/20/2025 10:03:43 
+
+ U action="route added" by="" policy=write time=dec/20/2025 10:03:42 
+

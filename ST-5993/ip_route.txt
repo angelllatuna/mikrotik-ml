@@ -1,0 +1,1 @@
+ 0 ADS  dst-address=202.60.8.0/21 gateway=10.9.32.1 gateway-status=10.9.32.1 reachable via  psc-vpn0 distance=1 scope=30 target-scope=10 

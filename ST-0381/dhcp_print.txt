@@ -1,0 +1,3 @@
+ 0   interface=port2 add-default-route=no use-peer-dns=yes use-peer-ntp=yes dhcp-options=hostname,clientid status=bound address=180.232.132.170/29 gateway=180.232.132.169 dhcp-server=180.232.132.169 primary-dns=203.167.97.66 secondary-dns=203.167.97.200 expires-after=18h10m21s 
+ 1   interface=port1 add-default-route=no use-peer-dns=yes use-peer-ntp=yes dhcp-options=hostname,clientid status=bound address=192.168.1.2/24 gateway=192.168.1.1 dhcp-server=192.168.1.1 primary-dns=192.168.1.1 expires-after=12h57m42s 
+

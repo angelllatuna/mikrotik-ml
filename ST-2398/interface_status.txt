@@ -1,0 +1,4 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=DC:2C:6E:85:0F:50 last-link-down-time=nov/27/2025 02:13:14 last-link-up-time=nov/27/2025 02:13:15 link-downs=224 
+ 1  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=DC:2C:6E:85:0F:52 last-link-up-time=nov/09/2025 18:19:24 link-downs=0 
+ 2  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=DC:2C:6E:85:0F:56 last-link-down-time=dec/22/2025 01:09:09 last-link-up-time=dec/22/2025 01:09:54 link-downs=70 
+ 3  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=DE:2C:6E:85:0F:56 last-link-up-time=nov/09/2025 18:19:18 link-downs=0 

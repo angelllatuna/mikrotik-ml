@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:56:8E last-link-down-time=dec/19/2025 15:49:20 last-link-up-time=dec/19/2025 15:49:22 link-downs=3 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:56:8F last-link-down-time=dec/21/2025 10:40:57 last-link-up-time=dec/21/2025 10:41:29 link-downs=1 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:56:90 last-link-up-time=dec/19/2025 15:45:31 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=08:55:31:9E:56:94 last-link-down-time=dec/22/2025 08:27:31 last-link-up-time=dec/22/2025 09:09:50 link-downs=21 
+ 4  RS comment=wifi-internet name=wlan3 default-name=wlan2 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=08:55:31:9E:56:93 last-link-down-time=dec/22/2025 09:09:57 last-link-up-time=dec/22/2025 09:23:43 link-downs=219 
+ 5  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=0A:55:31:9E:56:94 last-link-up-time=dec/19/2025 15:45:26 link-downs=0 
+ 6  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=08:55:31:9E:56:94 last-link-up-time=dec/19/2025 15:45:26 link-downs=0 
+ 7  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=1A:B4:A0:E8:C7:78 last-link-up-time=dec/19/2025 15:45:25 link-downs=0 
+ 8  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=62:C3:74:1B:81:03 last-link-up-time=dec/19/2025 15:45:26 link-downs=0 
+ 9  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:5F:9B:32:1A:26 last-link-down-time=dec/21/2025 13:59:56 last-link-up-time=dec/21/2025 13:59:57 link-downs=2 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:9B:E9:05:FC:47 last-link-down-time=dec/21/2025 13:59:55 last-link-up-time=dec/21/2025 13:59:57 link-downs=2 
+

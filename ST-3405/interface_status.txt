@@ -1,0 +1,8 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:C0:D7:9A last-link-down-time=dec/17/2025 06:30:25 last-link-up-time=dec/17/2025 06:30:33 link-downs=16 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:C0:D7:9B last-link-down-time=dec/18/2025 03:25:15 last-link-up-time=dec/18/2025 03:25:21 link-downs=11 
+ 2  RS name=port4 default-name=ether4 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:C0:D7:9D last-link-down-time=dec/18/2025 03:28:13 last-link-up-time=dec/18/2025 03:28:32 link-downs=19 
+ 3  RS name=port5 default-name=ether5 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:C0:D7:9E last-link-down-time=dec/13/2025 14:13:36 last-link-up-time=dec/13/2025 14:13:38 link-downs=2 
+ 4  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=D4:CA:6D:C0:D7:9F last-link-up-time=dec/11/2025 18:00:12 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=D4:CA:6D:C0:D7:9F last-link-up-time=dec/11/2025 16:29:15 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/11/2025 16:29:15 link-downs=0 
+ 7  R

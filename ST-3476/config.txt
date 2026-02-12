@@ -1,0 +1,26 @@
+# dec/22/2025 01:43:23 by RouterOS 6.48.2
+# software id = TWJ7-W850
+#
+# model = RB952Ui-5ac2nD
+# serial number = D3D90DDC4A0E
+/interface bridge
+add comment=BridgeWireless name=BridgeWireless
+add comment=lan mtu=1598 name=bridge1
+add fast-forward=no name=loopback0
+add name=null
+/interface ethernet
+set [ find default-name=ether1 ] comment=SECONDARY-CIRCUIT name=port1
+set [ find default-name=ether2 ] comment=PRIMARY-CIRCUIT name=port2
+set [ find default-name=ether3 ] name=port3
+set [ find default-name=ether4 ] name=port4
+set [ find default-name=ether5 ] name=port5
+/interface wireless
+set [ find default-name=wlan2 ] comment=wifi-internet disabled=no mode=\
+    ap-bridge mtu=2290 name=wlan3 ssid="CLiQQ WiFi"
+/interface wireless manual-tx-power-table
+set wlan3 comment=wifi-internet
+/interface wireless nstreme
+set wlan3 comment=wifi-internet
+/interface ovpn-client
+add certificate=ST-3476.crt_0 cipher=aes256 connect-to=202.60.9.220 \
+    mac-address=FE:E7:41:29:54:99 name=psc-vpn0 port=443 us

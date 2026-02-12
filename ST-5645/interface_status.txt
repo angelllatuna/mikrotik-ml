@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=F4:1E:57:5A:00:6E last-link-down-time=dec/17/2025 16:10:46 last-link-up-time=dec/17/2025 16:10:48 link-downs=1 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=F4:1E:57:5A:00:6F last-link-down-time=dec/17/2025 16:10:53 last-link-up-time=dec/17/2025 16:10:55 link-downs=1 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=F4:1E:57:5A:00:70 last-link-up-time=dec/17/2025 16:10:41 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=F4:1E:57:5A:00:74 last-link-down-time=dec/18/2025 19:25:09 last-link-up-time=dec/19/2025 01:30:41 link-downs=1 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=F6:1E:57:5A:00:74 last-link-up-time=dec/17/2025 16:10:35 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=F4:1E:57:5A:00:74 last-link-up-time=dec/17/2025 16:10:35 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/17/2025 16:10:35 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=dec/17/2025 16:10:35 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:82:F0:12:3D:9A last-link-down-time=dec/21/2025 10:47:37 last-link-up-time=dec/21/2025 10:47:40 link-downs=2 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:CB:55:44:32:87 last-link-down-time=dec/21/2025 10:47:38 last-link-up-time=dec/21/2025 10:47:40 link-downs=1 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:B3:A5:32:67:F1 last-link-down-time=dec/19/2025 10:20:13 last-link-up-time=dec/19/2025 22:21:48 link-downs=7 
+

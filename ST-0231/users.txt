@@ -1,0 +1,4 @@
+ 0    name=gtprodsupportronly group=read address=202.60.10.150/32 last-logged-in=dec/22/2025 00:11:26 
+ 1    name=gtprodsupportfull group=full address=202.60.10.244/32,202.60.11.244/32,202.60.11.135/32,202.60.10.122/32 last-logged-in=dec/17/2025 17:21:24 
+ 2    name=admin group=full address="" last-logged-in=dec/17/2025 17:17:18 
+

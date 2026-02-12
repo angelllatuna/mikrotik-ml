@@ -1,0 +1,52 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 14:21:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 14:21:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 14:11:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 14:11:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 14:01:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 14:01:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 13:51:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 13:51:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 13:41:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 13:41:12 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 13:31:22 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=aug/10/2025 13:31:12 
+
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=aug/03/2025 12:06:45 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=aug/03/2025 12:04:38 
+
+ U action="dhcp client removed" by="gtprodsupportfull" policy=write 
+    time=aug/03/2025 12:02:21 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=jul/15/2025 06:41:23 
+
+ U action="device changed" by="nms-manager" policy=write 
+    time=jul/15/2025 06:41:13 
+

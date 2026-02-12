@@ -1,0 +1,352 @@
+# dec/22/2025 01:49:07 by RouterOS 6.49.17
+# software id = LN3B-YJC0
+#
+# model = RB952Ui-5ac2nD
+# serial number = HH60A2ESX15
+/interface bridge
+add comment=BridgeWireless name=BridgeWireless
+add comment=lan mtu=1598 name=bridge1
+add fast-forward=no name=loopback0
+add name=null
+/interface ethernet
+set [ find default-name=ether1 ] comment=SECONDARY-CIRCUIT name=port1
+set [ find default-name=ether2 ] comment=PRIMARY-CIRCUIT name=port2
+set [ find default-name=ether3 ] name=port3
+set [ find default-name=ether4 ] name=port4
+set [ find default-name=ether5 ] name=port5
+/interface wireless
+set [ find default-name=wlan2 ] comment=wifi-internet disabled=no mode=\
+    ap-bridge mtu=2290 name=wlan3 ssid="CLiQQ WiFi"
+/interface wireless manual-tx-power-table
+set wlan3 comment=wifi-internet
+/interface wireless nstreme
+set wlan3 comment=wifi-internet
+/interface ovpn-client
+add certificate=ST-3550.crt_0 cipher=aes256 connect-to=202.60.9.220 \
+    mac-address=FE:14:AF:00:BF:F8 name=psc-vpn0 port=443 user=nobody
+add certificate=ST-3550.crt_0 cipher=aes256 connect-to=202.60.9.221 \
+    mac-address=FE:74:EE:D0:B5:20 name=psc-vpn1 port=443 user=nobody
+add certificate=ST-3550.crt_0 cipher=aes256 connect-to=202.60.9.224 \
+    mac-address=FE:42:C4:AE:3D:20 name=psc-vpn2 port=443 user=nobody
+/interface wireless security-profiles
+set [ find default=yes ] authentication-types=wpa-psk,wpa2-psk eap-methods="" \
+    supplicant-identity=MikroTik wpa-pre-shared-key=4AC802C22A36 \
+    wpa2-pre-shared-key=4AC802C22A36
+add authentication-types=wpa-psk,wpa2-psk eap-methods="" group-ciphers=\
+    tkip,aes-ccm management-protection=allowed mode=dynamic-keys name=lan \
+    supplicant-identity="" unicast-ciphers=tkip,aes-ccm wpa-pre-shared-key=\
+    psc10270013 wpa2-pre-shared-key=psc10270013
+/interface wireless
+set [ find default-name=wlan1 ] band=2ghz-b/g/n comment=wifi-lan disabled=no \
+    frequency=auto mode=ap-bridge mtu=2290 security-profile=lan ssid=\
+    pscwifi-store
+add comment=wifi-internet disabled=no mac-address=F6:1E:57:5A:00:EE \
+    master-interface=wlan1 mtu=2290 name=wlan2 ssid="CLiQQ WiFi"
+/interface wireless manual-tx-power-table
+set wlan1 comment=wifi-lan
+set wlan2 comment=wifi-internet
+/interface wireless nstreme
+set wlan1 comment=wifi-lan
+set *F comment=wifi-internet
+/ip firewall layer7-protocol
+add name=Facebook regexp="^.+(facebook.com).*\$"
+add name=Messenger regexp="^.+(messenger.com).*\$"
+add name=Youtube regexp="^.+(youtube.com).*\$"
+/ip hotspot profile
+add dns-name=cliqq.wifi hotspot-address=192.168.15.1 html-directory=\
+    flash/hotspot login-by=http-chap,http-pap name=hsprof1 use-radius=yes
+/ip hotspot user profile
+set [ find default=yes ] keepalive-timeout=10m
+/ip ipsec profile
+add dh-group=modp3072 enc-algorithm=aes-256 lifetime=1h name=MNMGT_VPN
+/ip ipsec peer
+add address=202.60.9.49/32 name=MNMGT_PEER profile=MNMGT_VPN
+/ip ipsec proposal
+add enc-algorithms=aes-256-cbc lifetime=1h name=MNMGT_PROPOSAL pfs-group=\
+    modp3072
+/ip pool
+add name=dhcp_pool1 ranges=192.168.15.2-192.168.15.254
+/ip dhcp-server
+add address-pool=dhcp_pool1 disabled=no interface=BridgeWireless lease-time=\
+    3h name=dhcp1
+/ip hotspot
+add address-pool=dhcp_pool1 disabled=no idle-timeout=20m interface=\
+    BridgeWireless name=hotspot1 profile=hsprof1
+/snmp community
+add addresses=202.60.10.73/32
+/system logging action
+set 3 remote=202.60.12.117
+add name=rsyslog1 remote=202.60.12.117 target=remote
+/interface bridge port
+add bridge=bridge1 interface=port3
+add bridge=bridge1 interface=port4
+add bridge=bridge1 interface=port5
+add bridge=bridge1 interface=wlan1
+add bridge=BridgeWireless interface=wlan2
+add bridge=BridgeWireless interface=wlan3
+/ip firewall connection tracking
+set icmp-timeout=2s
+/ip neighbor discovery-settings
+set discover-interface-list=none
+/ip address
+add address=192.168.14.100/24 comment=lan interface=bridge1 network=\
+    192.168.14.0
+add address=192.168.15.1/24 comment=wifi interface=BridgeWireless network=\
+    192.168.15.0
+/ip dhcp-client
+add add-default-route=no disabled=no interface=port1 script=":if (\$bound=1) d\
+    o={\r\
+    \n/ip route remove [find dst-address=202.60.9.224/32 comment!=\"via null\"\
+    ];\r\
+    \n/ip route add dst-address=202.60.9.224 gateway=(\$\"gateway-address\") s\
+    cope=10 disabled=no;\r\
+    \n/ip route remove [find dst-address=202.60.9.223/32 gateway=(\$\"gateway-\
+    address\")];\r\
+    \n/ip route add dst-address=202.60.9.223 gateway=(\$\"gateway-address\") s\
+    cope=10 disabled=no distance=2;\r\
+    \n}" use-peer-dns=no use-peer-ntp=no
+add add-default-route=no disabled=no interface=port2 script=":if (\$bound=1) d\
+    o={\r\
+    \n    :log info \"[DHCP] port2 bound configuring routes\";\r\
+    \n    :local gw \$\"gateway-address\";\r\
+    \n    /ip route add dst-address=202.60.9.221 gateway=(\$\"gateway-address\
+    \") scope=10 disabled=no;\r\
+    \n    /ip route remove [find dst-address=202.60.9.223/32 gateway=(\$\"gate\
+    way-address\")];\r\
+    \n    /ip route add dst-address=202.60.9.223 gateway=(\$\"gateway-address\
+    \") scope=10 disabled=no distance=2;\r\
+    \n} else={\r\
+    \n    :log warning \"[DHCP] port2 unbound removing routes\";\r\
+    \n    /ip route remove [find dst-address=202.60.9.221/32 comment!=\"via nu\
+    ll\"];\r\
+    \n}" use-peer-dns=no use-peer-ntp=no
+/ip dhcp-server network
+add address=192.168.15.0/24 dns-server=8.8.8.8,8.8.4.4 gateway=192.168.15.1
+/ip dns
+set servers=202.60.9.4,202.60.9.5
+/ip dns static
+add address=202.60.9.61 name=redeem.7-eleven.com.ph
+/ip firewall address-list
+add address=192.168.14.10 comment=desktop list=allow-internet
+add address=192.168.14.20 comment="cliqq kiosk" list=allow-internet
+add address=192.168.14.12 comment="zebra store" list=allow-internet
+add address=192.168.14.21 comment="zebra auditor" list=allow-internet
+add address=192.168.15.0/24 comment="CLiQQ WIFI" list=allow-internet
+add address=192.168.15.0/24 comment="CLiQQ WIFI" list=CLIQQ
+add address=192.168.18.6 comment="port 445" list=allow-445
+add address=202.60.11.135 comment=\
+    "SSH from prodsupport-bastion.apolloglobal.net" list=allow-ssh
+add address=202.60.10.122 comment=\
+    "SSH from prodsupport-bastion.apolloglobal.net" list=allow-ssh
+add address=202.60.11.244 comment="SSH from awx.apolloglobal.net" list=\
+    allow-ssh
+add address=202.60.10.244 comment="SSH from awx.apolloglobal.net" list=\
+    allow-ssh
+add address=202.60.10.150 comment="SSH from workconnect scripts" list=\
+    allow-ssh
+add address=10.9.64.1 comment="SSH from LO1" list=allow-ssh
+add address=10.9.96.1 comment="SSH from LO2" list=allow-ssh
+add address=10.9.128.1 comment="SSH from Mnmgt IP" list=allow-ssh
+add address=202.60.10.73 comment="SNMP from Telegraf" list=allow-snmp
+/ip firewall filter
+add action=log chain=forward comment=payconnectV2 dst-address=202.60.9.130 \
+    src-address=192.168.14.20
+add action=log chain=forward comment=payconnectV2 dst-address=202.60.9.132 \
+    src-address=192.168.14.1
+add action=log chain=forward comment=payconnectV2 dst-address=202.60.9.132 \
+    src-address=192.168.14.2
+add action=log chain=forward comment=payconnectV2 dst-address=202.60.9.132 \
+    src-address=192.168.14.3
+add action=accept chain=forward comment=payconnectV2 dst-address=202.60.9.130 \
+    src-address=192.168.14.20
+add action=accept chain=forward comment=payconnectV2 dst-address=202.60.9.132 \
+    src-address=192.168.14.1
+add action=accept chain=forward comment=payconnectV2 dst-address=202.60.9.132 \
+    src-address=192.168.14.2
+add action=accept chain=forward comment=payconnectV2 dst-address=202.60.9.132 \
+    src-address=192.168.14.3
+add action=log chain=forward comment=payconnectV2 dst-address=202.60.9.132 \
+    log-prefix="ALERT: payconnect"
+add action=log chain=forward comment=payconnectV2 dst-address=202.60.9.130 \
+    log-prefix="ALERT: payconnect"
+add action=drop chain=forward comment=payconnectV2 dst-address=202.60.9.132
+add action=drop chain=forward comment=payconnectV2 dst-address=202.60.9.130
+add action=passthrough chain=unused-hs-chain comment=\
+    "place hotspot rules here" disabled=yes
+add action=drop chain=forward comment="block site-to-site" dst-address=\
+    10.9.32.0/19
+add action=accept chain=forward comment=445 dst-address-list=allow-445 \
+    dst-port=445 protocol=tcp
+add action=drop chain=forward comment="block port 445" dst-port=445 protocol=\
+    tcp
+add action=drop chain=forward comment="block port 445" protocol=tcp src-port=\
+    445
+add action=drop chain=forward comment="Block Messenger" layer7-protocol=\
+    Messenger
+add action=drop chain=forward comment="Block Youtube" layer7-protocol=Youtube
+add action=drop chain=forward comment="Block Facebook" layer7-protocol=\
+    Facebook
+add action=accept chain=forward comment=dns dst-address=202.60.9.4 dst-port=\
+    53 protocol=udp src-address=192.168.14.0/24
+add action=accept chain=forward comment=dns dst-address=202.60.9.5 dst-port=\
+    53 protocol=udp src-address=192.168.14.0/24
+add action=log chain=forward comment=dns dst-port=53 log-prefix="ALERT: DNS" \
+    protocol=udp src-address=192.168.14.0/24
+add action=drop chain=forward comment=dns dst-port=53 protocol=udp \
+    src-address=192.168.14.0/24
+add action=accept chain=forward comment="Allow Internet" src-address-list=\
+    allow-internet
+add chain=forward comment="Allow CLIQQ users to Apollo web servers" \
+    dst-address=202.60.8.0/21 port=80,8080,443,8443 protocol=tcp \
+    src-address-list=CLIQQ
+add action=drop chain=forward comment=\
+    "Deny CLIQQ users to access store network" dst-address=192.168.0.0/16 \
+    src-address-list=CLIQQ
+add chain=input comment=SSH dst-port=22 protocol=tcp src-address-list=\
+    allow-ssh
+add action=log chain=input comment=SSH dst-port=22 log-prefix="ALERT: SSH" \
+    protocol=tcp src-address=0.0.0.0/0
+add action=drop chain=input comment=SSH dst-port=22 protocol=tcp src-address=\
+    0.0.0.0/0
+add chain=input comment=SNMP dst-port=161 protocol=udp src-address-list=\
+    allow-snmp
+add action=log chain=input comment=SNMP dst-port=161 log-prefix="ALERT: SNMP" \
+    protocol=tcp src-address=0.0.0.0/0
+add action=drop chain=input comment=SNMP dst-port=161 protocol=tcp \
+    src-address=0.0.0.0/0
+/ip firewall nat
+add action=passthrough chain=unused-hs-chain comment=\
+    "place hotspot rules here" disabled=yes
+add action=masquerade chain=srcnat out-interface=port2
+add action=masquerade chain=srcnat out-interface=port1
+add action=masquerade chain=srcnat out-interface=psc-vpn0
+add action=dst-nat chain=dstnat comment="vnc to pc" dst-port=7200 \
+    in-interface=psc-vpn0 protocol=tcp to-addresses=192.168.14.10 to-ports=\
+    5900
+add action=dst-nat chain=dstnat comment=" vnc to pos1" dst-port=7201 \
+    in-interface=psc-vpn0 protocol=tcp to-addresses=192.168.14.1 to-ports=\
+    5900
+add action=dst-nat chain=dstnat comment="vnc to pos2" dst-port=7202 \
+    in-interface=psc-vpn0 protocol=tcp to-addresses=192.168.14.2 to-ports=\
+    5900
+add action=dst-nat chain=dstnat comment="vnc to pos3" dst-port=7203 \
+    in-interface=psc-vpn0 protocol=tcp to-addresses=192.168.14.3 to-ports=\
+    5900
+add action=dst-nat chain=dstnat comment="vnc to kiosk" dst-port=7220 \
+    in-interface=psc-vpn0 protocol=tcp to-addresses=192.168.14.20 to-ports=\
+    5900
+add action=dst-nat chain=dstnat comment="8080 to desktop" dst-port=8080 \
+    in-interface=psc-vpn0 protocol=tcp to-addresses=192.168.14.10 to-ports=\
+    8080
+/ip hotspot user
+add disabled=yes name=admin
+/ip hotspot walled-garden
+add comment="place hotspot rules here" disabled=yes
+add dst-host=*.7-eleven.com.ph
+add comment=7-eleven.com.ph dst-host=*.7-eleven.com.ph server=hotspot1
+add comment=cliqq.net dst-host=*.cliqq.net server=hotspot1
+/ip hotspot walled-garden ip
+add action=accept disabled=no dst-host=api.rappler.net server=hotspot1
+add action=accept disabled=no dst-address=202.60.9.174 server=hotspot1
+add action=accept disabled=no dst-address=202.60.9.61 server=hotspot1
+add action=accept disabled=no dst-address=192.168.7.237 server=hotspot1
+add action=accept comment="for cdn.7-eleven.com.ph" disabled=no dst-address=\
+    202.60.9.120
+add action=accept disabled=no dst-address=192.168.18.185 server=hotspot1
+add action=accept disabled=no dst-host=redeem.7-eleven.com.ph server=hotspot1
+add action=accept disabled=no dst-host=www.7-eleven.com.ph server=hotspot1
+add action=accept disabled=no dst-host=pay.7-eleven.com.ph server=hotspot1
+add action=accept disabled=no dst-host=wifi.7-eleven.com.ph server=hotspot1
+add action=accept disabled=no dst-host=cdn.7-eleven.com.ph server=hotspot1
+add action=accept disabled=no dst-host=api.cliqq.net server=hotspot1
+add action=accept disabled=no dst-host=cdn.cliqq.net server=hotspot1
+add action=accept disabled=no dst-host=redeem.cliqq.net server=hotspot1
+add action=accept disabled=no dst-host=rewards.cliqq.net server=hotspot1
+add action=accept disabled=no dst-host=wallet.cliqq.net server=hotspot1
+add action=accept disabled=no dst-host=wifi.cliqq.net server=hotspot1
+/ip ipsec identity
+add mode-config=request-only peer=MNMGT_PEER remote-id=ignore secret=\
+    apollokey
+/ip ipsec policy
+add dst-address=202.60.8.0/21 level=unique peer=MNMGT_PEER proposal=\
+    MNMGT_PROPOSAL src-address=10.8.222.78/32 tunnel=yes
+/ip route
+add check-gateway=ping distance=1 gateway=202.60.9.224
+add distance=10 gateway=192.168.8.1
+add check-gateway=ping distance=10 gateway=202.60.9.221
+add check-gateway=ping comment="via PRIMARY" distance=1 dst-address=\
+    202.60.9.220/32 gateway=202.60.9.221
+add check-gateway=ping comment="via BACKUP" distance=10 dst-address=\
+    202.60.9.220/32 gateway=202.60.9.224
+add distance=1 dst-address=202.60.9.221/32 gateway=192.168.0.1 scope=10
+add check-gateway=ping comment="via null" distance=10 dst-address=\
+    202.60.9.221/32 gateway=null
+add distance=2 dst-address=202.60.9.223/32 gateway=192.168.8.1 scope=10
+add distance=2 dst-address=202.60.9.223/32 gateway=192.168.0.1 scope=10
+add distance=1 dst-address=202.60.9.224/32 gateway=192.168.8.1 scope=10
+add check-gateway=ping comment="via null" distance=10 dst-address=\
+    202.60.9.224/32 gateway=null
+/ip service
+set telnet disabled=yes
+set ftp disabled=yes
+set www disabled=yes
+set api disabled=yes
+set winbox disabled=yes
+set api-ssl disabled=yes
+/ip ssh
+set forwarding-enabled=remote strong-crypto=yes
+/radius
+add address=202.60.9.174 secret=ap0ll0vpn-server service=hotspot timeout=10s
+/snmp
+set contact=APOLLO enabled=yes location=Makati trap-version=2
+/system clock
+set time-zone-name=Asia/Manila
+/system identity
+set name=ST-3550V3.3A
+/system logging
+add action=rsyslog1 topics=pppoe,ppp,info,!debug
+add action=rsyslog1 topics=system,info,!debug
+add action=rsyslog1 topics=radius,!debug
+add action=rsyslog1 topics=route,!debug
+add action=rsyslog1 topics=interface,!debug
+add action=rsyslog1 topics=system,error,critical
+add action=rsyslog1 topics=system,info
+add action=rsyslog1 topics=system,info,account
+add action=rsyslog1 topics=firewall
+/system ntp client
+set enabled=yes primary-ntp=162.159.200.1 secondary-ntp=162.159.200.123
+/system scheduler
+add name=VPN0 on-event=":global REFRESHVPN0\
+    \n:set REFRESHVPN0 0" policy=\
+    ftp,reboot,read,write,policy,test,password,sniff,sensitive start-time=\
+    startup
+add interval=2m name=checkvpn on-event="/system script run checkvpn" policy=\
+    ftp,reboot,read,write,policy,test,password,sniff,sensitive,romon \
+    start-date=mar/24/2022 start-time=17:20:54
+add interval=10m name=refreshvpn on-event="/system script run refreshvpn" \
+    policy=ftp,reboot,read,write,policy,test,password,sniff,sensitive,romon \
+    start-date=mar/24/2022 start-time=17:21:12
+/system script
+add dont-require-permissions=no name=checkvpn owner=admin policy=\
+    ftp,reboot,read,write,policy,test,password,sniff,sensitive,romon source=":\
+    global REFRESHVPN0\
+    \n:if (![/interface ovpn-client get psc-vpn0 running]) do={ :set REFRESHVP\
+    N0 (\$REFRESHVPN0 + 1) } else={:set REFRESHVPN0 0}"
+add dont-require-permissions=no name=refreshvpn owner=admin policy=\
+    ftp,reboot,read,write,policy,test,password,sniff,sensitive,romon source=":\
+    global REFRESHVPN0\
+    \n:if (\$REFRESHVPN0>=5) do={\
+    \n:log info message=(\"Refresh VPN0\")\
+    \n/interface ovpn-client disable psc-vpn0\
+    \n:delay 10s\
+    \n/interface ovpn-client enable psc-vpn0\
+    \n:set REFRESHVPN0 0\
+    \n}"
+/tool bandwidth-server
+set enabled=no
+/tool mac-server
+set allowed-interface-list=none
+/tool mac-server mac-winbox
+set allowed-interface-list=none
+/tool mac-server ping
+set enabled=no

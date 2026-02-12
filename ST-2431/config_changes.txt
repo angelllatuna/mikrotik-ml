@@ -1,0 +1,108 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:31:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:31:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:21:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:21:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:11:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:11:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:01:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 22:01:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:51:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:51:12 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:41:22 
+
+ U action="device changed" by="admin" policy=write time=dec/06/2025 21:41:12 
+
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=dec/02/2025 08:13:24 
+
+ U action="route added" by="" policy=write time=dec/02/2025 08:11:52 
+
+ U action="route removed" by="" policy=write time=dec/02/2025 08:11:52 
+
+ U action="route added" by="" policy=write time=dec/02/2025 08:11:52 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=dec/02/2025 08:11:50 
+
+ U action="dhcp client removed" by="gtprodsupportfull" policy=write 
+    time=dec/02/2025 08:09:20 
+
+ U action="device changed" by="admin" policy=write time=nov/22/2025 14:51:22 
+
+ U action="device changed" by="admin" policy=write time=nov/22/2025 14:51:12 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:59:56 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:59:56 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:59:55 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:59:55 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:52:24 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:52:24 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:52:24 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:52:24 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:47:52 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:47:52 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:47:52 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:47:52 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:45:58 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:45:58 
+
+ U action="route added" by="" policy=write time=nov/14/2025 21:45:58 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 21:45:58 
+
+ U action="route added" by="" policy=write time=nov/14/2025 02:56:46 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 02:56:46 
+
+ U action="route added" by="" policy=write time=nov/14/2025 02:56:46 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 02:56:46 
+
+ U action="route added" by="" policy=write time=nov/14/2025 02:48:36 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 02:48:36 
+
+ U action="route added" by="" policy=write time=nov/14/2025 02:48:36 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 02:48:36 
+
+ U action="route added" by="" policy=write time=nov/14/2025 02:46:50 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 02:46:50 
+
+ U action="route added" by="" policy=write time=nov/14/2025 02:46:50 
+
+ U action="route removed" by="" policy=write time=nov/14/2025 02:46:50 
+
+ U action="route added" by="" policy=write time=nov/13/2025 08:30:42 
+
+ U action="route removed" by="" policy=write time=nov/13/2025 08:30:42 
+
+ U action="route added" by="" policy=write time=nov/13/2025 08:30:42 
+
+ U action="route removed" by="" policy=write time=nov/13/2025 08:30:42 
+

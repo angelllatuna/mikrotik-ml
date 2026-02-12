@@ -1,0 +1,34 @@
+ 0 ADS  dst-address=202.60.8.0/21 gateway=10.9.32.1 gateway-status=10.9.32.1 reachable via  psc-vpn0 distance=1 scope=30 target-scope=10 
+ 1 ADS  dst-address=202.60.9.49/32 gateway=10.9.32.1 gateway-status=10.9.32.1 reachable via  psc-vpn0 distance=1 scope=30 target-scope=10 
+ 2 A S  comment=via PRIMARY dst-address=202.60.9.220/32 gateway=202.60.9.221 gateway-status=202.60.9.221 recursive via 192.168.254.254 port2 check-gateway=ping distance=1 scope=30 target-scope=10 
+ 3   S  comment=via PRIMARY dst-address=202.60.9.220/32 gateway=202.60.9.221 gateway-status=202.60.9.221 recursive via 192.168.254.254 port2 check-gateway=ping distance=1 scope=30 target-scope=10 
+ 4   S  comment=via PRIMARY dst-address=202.60.9.220/32 gateway=202.60.9.221 gateway-status=202.60.9.221 recursive via 192.168.254.254 port2 check-gateway=ping distance=1 scope=30 target-scope=10 
+ 5   S  comment=via PRIMARY dst-address=202.60.9.220/32 gateway=202.60.9.221 gateway-status=202.60.9.221 recursive via 192.168.254.254 port2 check-gateway=ping distance=1 scope=30 target-scope=10 
+ 6   S  comment=via PRIMARY dst-address=202.60.9.220/32 gateway=202.60.9.221 gateway-status=202.60.9.221 recursive via 192.168.254.254 port2 check-gateway=ping distance=1 scope=30 target-scope=10 
+ 7   S  comment=via BACKUP dst-address=202.60.9.220/32 gateway=202.60.9.224 gateway-status=202.60.9.224 recursive via 192.168.8.1 port1 check-gateway=ping distance=10 scope=30 target-scope=10 
+ 8   S  comment=via BACKUP dst-address=202.60.9.220/32 gateway=202.60.9.224 gateway-status=202.60.9.224 recursive via 192.168.8.1 port1 check-gateway=ping distance=10 scope=30 target-scope=10 
+ 9   S  comment=via BACKUP dst-address=202.60.9.220/32 gateway=202.60.9.224 gateway-status=202.60.9.224 recursive via 192.168.8.1 port1 check-gateway=ping distance=10 scope=30 target-scope=10 
+10   S  comment=via BACKUP dst-address=202.60.9.220/32 gateway=202.60.9.224 gateway-status=202.60.9.224 recursive via 192.168.8.1 port1 check-gateway=ping distance=10 scope=30 target-scope=10 
+11   S  comment=via BACKUP dst-address=202.60.9.220/32 gateway=202.60.9.224 gateway-status=202.60.9.224 recursive via 192.168.8.1 port1 check-gateway=ping distance=10 scope=30 target-scope=10 
+12 A S  dst-address=202.60.9.221/32 gateway=192.168.254.254 gateway-status=192.168.254.254 reachable via  port2 distance=1 scope=10 target-scope=10 
+13   S  comment=via null dst-address=202.60.9.221/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+14   S  comment=via null dst-address=202.60.9.221/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+15   S  comment=via null dst-address=202.60.9.221/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+16   S  comment=via null dst-address=202.60.9.221/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+17   S  comment=via null dst-address=202.60.9.221/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+18 A S  dst-address=202.60.9.223/32 gateway=192.168.254.254 gateway-status=192.168.254.254 reachable via  port2 distance=2 scope=10 target-scope=10 
+19   S  dst-address=202.60.9.223/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=2 scope=10 target-scope=10 
+20 A S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+21   S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+22   S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+23   S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+24   S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+25   S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+26   S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+27   S  dst-address=202.60.9.224/32 gateway=192.168.8.1 gateway-status=192.168.8.1 reachable via  port1 distance=1 scope=10 target-scope=10 
+28   S  comment=via null dst-address=202.60.9.224/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+29   S  comment=via null dst-address=202.60.9.224/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+30   S  comment=via null dst-address=202.60.9.224/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+31   S  comment=via null dst-address=202.60.9.224/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+32   S  comment=via null dst-address=202.60.9.224/32 gateway=null gateway-status=null reachable check-gateway=ping distance=10 scope=30 target-scope=10 
+

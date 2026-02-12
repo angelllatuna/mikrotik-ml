@@ -1,0 +1,10 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=dec/01/2025 10:26:02 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=dec/01/2025 10:23:35 
+
+ U action="dhcp client removed" by="gtprodsupportfull" policy=write 
+    time=dec/01/2025 10:19:47 
+

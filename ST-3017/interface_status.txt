@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:5F:D3 last-link-down-time=dec/21/2025 10:57:13 last-link-up-time=dec/21/2025 10:57:15 link-downs=2 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:5F:D4 last-link-up-time=dec/12/2025 04:38:03 link-downs=0 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:5F:D5 last-link-down-time=dec/21/2025 20:12:06 last-link-up-time=dec/21/2025 20:12:09 link-downs=21934 
+ 3  RS name=port4 default-name=ether4 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9E:5F:D6 last-link-down-time=dec/20/2025 18:41:12 last-link-up-time=dec/20/2025 18:41:15 link-downs=2 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=0A:55:31:9E:5F:D9 last-link-up-time=dec/12/2025 04:37:59 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=08:55:31:9E:5F:D9 last-link-up-time=dec/12/2025 04:37:59 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=1A:B4:A0:E8:C7:78 last-link-up-time=dec/12/2025 04:37:59 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=62:C3:74:1B:81:03 last-link-up-time=dec/12/2025 04:37:59 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:A7:D3:2B:99:96 last-link-down-time=dec/22/2025 00:25:05 last-link-up-time=dec/22/2025 00:25:07 link-downs=1 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:16:80:D3:DC:D0 last-link-down-time=dec/22/2025 00:25:16 last-link-up-time=dec/22/2025 00:25:17 link-downs=2 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:2A:E6:29:1E:1A last-link-down-time=dec/17/2025 09:18:34 last-link-up-time=dec/17/2025 09:18:37 link-downs=3 
+

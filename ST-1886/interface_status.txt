@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=E4:8D:8C:54:CB:2C last-link-up-time=dec/20/2025 21:44:01 link-downs=0 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=E4:8D:8C:54:CB:2D last-link-up-time=dec/20/2025 21:44:02 link-downs=0 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=E4:8D:8C:54:CB:2E last-link-down-time=dec/22/2025 03:15:23 last-link-up-time=dec/22/2025 03:15:25 link-downs=5 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=E4:8D:8C:54:CB:31 last-link-down-time=dec/22/2025 02:24:06 last-link-up-time=dec/22/2025 02:24:12 link-downs=6 
+ 4  R  comment=wifi-internet name=wlan2 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=E6:8D:8C:54:CB:31 last-link-down-time=dec/22/2025 09:37:33 last-link-up-time=dec/22/2025 10:00:19 link-downs=125 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=E4:8D:8C:54:CB:31 last-link-up-time=dec/20/2025 21:43:55 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/20/2025 21:43:55 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=dec/20/2025 21:43:55 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:8B:15:BC:99:64 last-link-down-time=dec/20/2025 21:47:14 last-link-up-time=dec/20/2025 21:47:26 link-downs=1 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:24:0D:3A:5E:86 last-link-up-time=dec/20/2025 21:45:14 link-downs=0 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:B5:AC:B3:BF:09 last-link-up-time=dec/20/2025 21:44:20 link-downs=0 
+

@@ -1,0 +1,56 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="system identity changed" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 10:45:06 
+
+ U action="route added" by="" policy=write time=dec/04/2025 10:42:36 
+
+ U action="route removed" by="" policy=write time=dec/04/2025 10:42:36 
+
+ U action="route added" by="" policy=write time=dec/04/2025 10:42:36 
+
+ U action="dhcp client added" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 10:42:32 
+
+ U action="dhcp client removed" by="gtprodsupportfull" policy=write 
+    time=dec/04/2025 10:40:36 
+
+ U action="route added" by="" policy=write time=nov/19/2025 00:42:39 
+
+ U action="route removed" by="" policy=write time=nov/19/2025 00:42:39 
+
+ U action="route added" by="" policy=write time=nov/19/2025 00:42:39 
+
+ U action="route removed" by="" policy=write time=nov/19/2025 00:42:39 
+
+ U action="route added" by="" policy=write time=nov/18/2025 15:30:48 
+
+ U action="route removed" by="" policy=write time=nov/18/2025 15:30:48 
+
+ U action="route added" by="" policy=write time=nov/18/2025 15:30:48 
+
+ U action="route removed" by="" policy=write time=nov/18/2025 15:30:48 
+
+ U action="route added" by="" policy=write time=nov/18/2025 14:07:14 
+
+ U action="route removed" by="" policy=write time=nov/18/2025 14:07:14 
+
+ U action="route added" by="" policy=write time=nov/18/2025 14:07:14 
+
+ U action="route removed" by="" policy=write time=nov/18/2025 14:07:14 
+
+ U action="route added" by="" policy=write time=oct/31/2025 18:54:37 
+
+ U action="route removed" by="" policy=write time=oct/31/2025 18:54:37 
+
+ U action="route added" by="" policy=write time=oct/31/2025 18:54:36 
+
+ U action="route removed" by="" policy=write time=oct/31/2025 18:54:36 
+
+ U action="route added" by="" policy=write time=oct/05/2025 10:39:12 
+
+ U action="route removed" by="" policy=write time=oct/05/2025 10:39:12 
+
+ U action="route added" by="" policy=write time=oct/05/2025 10:39:12 
+
+ U action="route removed" by="" policy=write time=oct/05/2025 10:39:12 
+

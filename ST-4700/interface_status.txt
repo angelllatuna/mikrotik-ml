@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=F4:1E:57:5B:6D:C9 last-link-down-time=dec/15/2025 21:52:31 last-link-up-time=dec/15/2025 21:52:35 link-downs=2 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=F4:1E:57:5B:6D:CA last-link-down-time=dec/15/2025 21:53:11 last-link-up-time=dec/15/2025 21:53:13 link-downs=4 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=F4:1E:57:5B:6D:CB last-link-up-time=dec/14/2025 12:38:37 link-downs=0 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=F4:1E:57:5B:6D:CF last-link-down-time=dec/20/2025 02:55:50 last-link-up-time=dec/20/2025 02:55:54 link-downs=11 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=F6:1E:57:5B:6D:CF last-link-up-time=dec/14/2025 12:38:32 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=F4:1E:57:5B:6D:CF last-link-up-time=dec/14/2025 12:38:32 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=dec/14/2025 12:38:32 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=dec/14/2025 12:38:32 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:17:AE:1E:A2:EE last-link-down-time=dec/18/2025 20:55:56 last-link-up-time=dec/18/2025 20:55:59 link-downs=4 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:83:6F:39:DB:34 last-link-down-time=dec/18/2025 20:45:54 last-link-up-time=dec/18/2025 20:53:53 link-downs=2 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:5F:92:6C:4F:FA last-link-down-time=dec/15/2025 21:34:51 last-link-up-time=dec/15/2025 21:53:32 link-downs=1 
+

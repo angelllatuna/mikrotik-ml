@@ -1,0 +1,4 @@
+ 0   name=mngmtaccnt group=full address="" last-logged-in=apr/12/2022 11:01:56 
+ 1   name=gtprodsupportronly group=read address=202.60.10.150/32 last-logged-in=dec/21/2025 20:12:56 
+ 2   name=gtprodsupportfull group=full address=202.60.10.244/32,202.60.11.244/32,202.60.11.135/32,202.60.10.122/32 last-logged-in=aug/10/2024 16:28:35 
+

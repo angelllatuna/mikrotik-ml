@@ -1,0 +1,2 @@
+ 0 I interface=port2 add-default-route=no use-peer-dns=no use-peer-ntp=no dhcp-options=hostname,clientid 
+

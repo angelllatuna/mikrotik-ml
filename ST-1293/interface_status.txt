@@ -1,0 +1,12 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9F:A2:09 last-link-down-time=dec/03/2025 01:20:31 last-link-up-time=dec/03/2025 01:20:33 link-downs=2 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9F:A2:0A last-link-down-time=dec/01/2025 13:18:51 last-link-up-time=dec/01/2025 13:18:52 link-downs=169 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=08:55:31:9F:A2:0B last-link-down-time=dec/15/2025 08:47:44 last-link-up-time=dec/15/2025 08:47:46 link-downs=30 
+ 3  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=08:55:31:9F:A2:0F last-link-down-time=dec/22/2025 09:21:14 last-link-up-time=dec/22/2025 09:21:15 link-downs=2946 
+ 4  R  comment=BridgeWireless name=BridgeWireless type=bridge mtu=auto actual-mtu=1600 l2mtu=1600 mac-address=08:55:31:9F:A2:0E last-link-up-time=oct/28/2025 12:56:46 link-downs=0 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=08:55:31:9F:A2:0F last-link-up-time=oct/28/2025 12:56:46 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=oct/28/2025 12:56:46 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=oct/28/2025 12:56:46 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:95:39:C4:4E:B9 last-link-down-time=dec/16/2025 09:19:55 last-link-up-time=dec/16/2025 09:19:57 link-downs=134 
+ 9  R  name=psc-vpn1 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:17:90:23:0A:DE last-link-down-time=dec/18/2025 14:54:32 last-link-up-time=dec/18/2025 14:54:35 link-downs=6 
+10  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:9C:54:B5:30:91 last-link-down-time=dec/19/2025 21:58:05 last-link-up-time=dec/19/2025 21:58:46 link-downs=92 
+

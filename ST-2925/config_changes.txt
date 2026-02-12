@@ -1,0 +1,55 @@
+Flags: U - undoable, R - redoable, F - floating-undo 
+ U action="device changed" by="admin" policy=write time=dec/15/2025 10:31:22 
+
+ U action="device changed" by="admin" policy=write time=dec/15/2025 10:31:12 
+
+ U action="device changed" by="admin" policy=write time=dec/12/2025 19:51:23 
+
+ U action="device changed" by="admin" policy=write time=dec/12/2025 19:51:13 
+
+ U action="route added" by="" policy=write time=dec/10/2025 14:05:04 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 14:05:04 
+
+ U action="route added" by="" policy=write time=dec/10/2025 14:05:03 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 14:05:03 
+
+ U action="route added" by="" policy=write time=dec/10/2025 12:35:24 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 12:35:24 
+
+ U action="route added" by="" policy=write time=dec/10/2025 12:35:24 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 12:35:24 
+
+ U action="route added" by="" policy=write time=dec/10/2025 12:03:46 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 12:03:46 
+
+ U action="route added" by="" policy=write time=dec/10/2025 12:03:46 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 12:03:46 
+
+ U action="route added" by="" policy=write time=dec/10/2025 11:53:26 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 11:53:26 
+
+ U action="route added" by="" policy=write time=dec/10/2025 11:53:26 
+
+ U action="route removed" by="" policy=write time=dec/10/2025 11:53:26 
+
+ U action="route added" by="" policy=write time=dec/08/2025 15:01:11 
+
+ U action="route removed" by="" policy=write time=dec/08/2025 15:01:11 
+
+ U action="route added" by="" policy=write time=dec/08/2025 15:01:11 
+
+ U action="route added" by="" policy=write time=dec/08/2025 15:01:11 
+
+ U action="route removed" by="" policy=write time=dec/08/2025 15:01:11 
+
+ U action="route removed" by="" policy=write time=dec/08/2025 15:01:11 
+
+ U action="route added" by="" policy=write time=dec/08/2025 15:01:10 
+

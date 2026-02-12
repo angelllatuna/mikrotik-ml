@@ -1,0 +1,11 @@
+ 0  R  comment=SECONDARY-CIRCUIT name=port1 default-name=ether1 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:FC:42:12 last-link-down-time=dec/19/2025 15:29:58 last-link-up-time=dec/19/2025 15:30:00 link-downs=4 
+ 1  R  comment=PRIMARY-CIRCUIT name=port2 default-name=ether2 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:FC:42:13 last-link-down-time=dec/20/2025 09:54:09 last-link-up-time=dec/20/2025 09:54:10 link-downs=52 
+ 2  RS name=port3 default-name=ether3 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:FC:42:14 last-link-down-time=dec/20/2025 14:48:36 last-link-up-time=dec/20/2025 14:48:38 link-downs=236 
+ 3  RS name=port5 default-name=ether5 type=ether mtu=1500 actual-mtu=1500 l2mtu=1598 max-l2mtu=2028 mac-address=D4:CA:6D:FC:42:16 last-link-down-time=dec/21/2025 20:17:18 last-link-up-time=dec/22/2025 05:21:55 link-downs=40 
+ 4  RS comment=wifi-lan name=wlan1 default-name=wlan1 type=wlan mtu=2290 actual-mtu=2290 l2mtu=1600 max-l2mtu=2290 mac-address=D4:CA:6D:FC:42:17 last-link-down-time=dec/21/2025 11:43:18 last-link-up-time=dec/21/2025 11:43:28 link-downs=73 
+ 5  R  comment=lan name=bridge1 type=bridge mtu=1598 actual-mtu=1500 l2mtu=1598 mac-address=D4:CA:6D:FC:42:17 last-link-up-time=nov/13/2025 21:38:44 link-downs=0 
+ 6  R  name=loopback0 type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=AA:B3:B9:A4:DE:D1 last-link-up-time=nov/13/2025 21:38:43 link-downs=0 
+ 7  R  name=null type=bridge mtu=auto actual-mtu=1500 l2mtu=65535 mac-address=96:D1:2B:B2:7C:5E last-link-up-time=nov/13/2025 21:38:44 link-downs=0 
+ 8  R  name=psc-vpn0 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:9D:F0:8D:0D:1C last-link-down-time=dec/19/2025 15:31:28 last-link-up-time=dec/19/2025 15:31:30 link-downs=36 
+ 9  R  name=psc-vpn2 type=ovpn-out mtu=1500 actual-mtu=1500 mac-address=FE:A6:D9:DC:92:8D last-link-down-time=dec/19/2025 15:31:29 last-link-up-time=dec/19/2025 15:31:30 link-downs=4 
+
